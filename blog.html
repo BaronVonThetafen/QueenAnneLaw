@@ -260,12 +260,17 @@
     }
 
     .footer-grid {
-      display: flex;
-      justify-content: space-between;
-      gap: 1rem;
-      flex-wrap: wrap;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 2rem;
+      align-items: start;
       border-top: 1px solid var(--line);
       padding-top: 1.25rem;
+    }
+    .footer-brand { line-height: 1.8; }
+    .footer-resource { line-height: 1.8; }
+    @media (max-width: 720px) {
+      .footer-grid { grid-template-columns: 1fr; gap: 1.25rem; }
     }
 
     @media (max-width: 980px) {
@@ -311,12 +316,12 @@ gtag('config', 'AW-725841277');
         <span>Queen Anne Law</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="index.html#services">Services</a>
         <a href="index.html#why-queen-anne">Why Us</a>
-        <a href="blog.html">Blog</a>
+        <a href="index.html#services">Services</a>
+	<a href="blog.html">Blog</a>
         <a href="index.html#consultation">Consultation</a>
         <a href="tel:+12532344676" class="nav-phone" aria-label="Call Queen Anne Law at 253-234-4676">☎ 253-234-4676</a>
-<a href="https://bookings.cloud.microsoft/bookwithme/user/c41d246a22774164b574dec998bca8eb@queenannelaw.com/meetingtype/-AeSYvt99UK_zOey_jnRFw2?anonymous&amp;ismsaljsauthenabled&amp;ep=mcard" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book Initial Consultation</a>
+<a href="https://bookings.cloud.microsoft/bookwithme/user/c41d246a22774164b574dec998bca8eb@queenannelaw.com/meetingtype/-AeSYvt99UK_zOey_jnRFw2?anonymous&ismsaljsauthenabled&ep=mcard" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book Initial Consultation</a>
       </nav>
     </div>
   </header>
@@ -343,7 +348,7 @@ gtag('config', 'AW-725841277');
       <div class="container">
         <span class="eyebrow">Articles</span>
         <h2>Recent writing from Queen Anne Law.</h2>
-        <p class="section-intro">
+        <p class="section-intro" style="max-width: 100%;">
           Explore estate planning topics that commonly affect Washington State families, including trust planning, taxable estates, and digital assets.
         </p>
 
@@ -442,15 +447,13 @@ gtag('config', 'AW-725841277');
 
   <footer>
     <div class="container footer-grid">
-      <div>
-        <strong>Queen Anne Law</strong><br />
-        Estate Planning & Probate in Queen Anne Seattle
-      </div>
-      <div>
+      <div class="footer-brand">
+        <strong>Queen Anne Law, PLLC</strong><br />
+        Estate Planning & Probate in Queen Anne, Seattle<br />
         Wills • Trusts • Estates • Probate
       </div>
       <div>
-        &copy; <span id="copyright-year"></span> Queen Anne Law
+        &copy; 2026-2027 Queen Anne Law, PLLC
       </div>
           <div class="footer-resource">
         <a href="https://washingtonprobates.com/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;font-weight:600;">Washington Probates</a><br />
@@ -459,9 +462,7 @@ gtag('config', 'AW-725841277');
 </div>
   </footer>
 
-  <script>
-    document.getElementById('copyright-year').textContent = new Date().getFullYear();
-  </script>
+
 <script>
   document.addEventListener('click', function(e) {
     const a = e.target.closest('a[href]');
