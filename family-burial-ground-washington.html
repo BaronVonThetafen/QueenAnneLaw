@@ -381,6 +381,16 @@
   
     .nav-links .nav-phone { color: var(--accent); font-weight: 700; white-space: nowrap; }
     .nav-links .nav-phone:hover { text-decoration: underline; }
+
+/* Homepage-matched navigation, consultation and footer */
+.nav-links .nav-phone { color:var(--accent);font-weight:700;white-space:nowrap; }
+.nav-links .nav-phone:hover { text-decoration:underline; }
+.section.consultation h2 {font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.15;margin:0 0 .8rem;font-weight:600;}
+.section.consultation .section-intro {max-width:100%;color:var(--muted);margin-bottom:1.6rem;}
+#consult-submit {font-family:Georgia,"Times New Roman",serif;}
+.footer-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;align-items:start;border-top:1px solid var(--line);padding-top:1.25rem;}
+.footer-brand,.footer-resource {line-height:1.8;}
+@media(max-width:720px){.footer-grid {grid-template-columns:1fr;gap:1.25rem;} .nav {align-items:flex-start;flex-direction:column;} form {grid-template-columns:1fr;}}
 </style>
 <script type="application/ld+json">
   {
@@ -412,19 +422,21 @@ gtag('config', 'AW-725841277');
 </head>
 <body>
 <header>
-<div class="container nav">
-<a class="brand" href="index.html">
-<img alt="Queen Anne Law logo" src="assets/favicons/favicon-32x32.png"/>
-<span>Queen Anne Law</span>
-</a>
-<nav aria-label="Primary" class="nav-links">
-<a href="index.html">Home</a>
-<a href="blog.html">Blog</a>
-<a href="tel:+12532344676" class="nav-phone" aria-label="Call Queen Anne Law at 253-234-4676">☎ 253-234-4676</a>
-<a class="btn btn-primary" href="#consultation">Book Initial Consultation</a>
-</nav>
-</div>
-</header>
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <img src="assets/favicons/favicon-32x32.png" alt="Queen Anne Law logo" />
+        <span>Queen Anne Law</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#why-queen-anne">Why Us</a>
+        <a href="index.html#services">Services</a>
+	<a href="blog.html">Blog</a>
+        <a href="index.html#consultation">Consultation</a>
+        <a href="tel:+12532344676" class="nav-phone" aria-label="Call Queen Anne Law at 253-234-4676">☎ 253-234-4676</a>
+<a href="https://bookings.cloud.microsoft/bookwithme/user/c41d246a22774164b574dec998bca8eb@queenannelaw.com/meetingtype/-AeSYvt99UK_zOey_jnRFw2?anonymous&ismsaljsauthenabled&ep=mcard" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book Initial Consultation</a>
+      </nav>
+    </div>
+  </header>
 <main>
 <section class="hero">
 <div class="container hero-grid">
@@ -572,93 +584,89 @@ gtag('config', 'AW-725841277');
 </div>
 </section>
 <section class="section consultation" id="consultation">
-<div class="container consult-grid">
-<div class="portrait">
-<img alt="Attorney headshot for Queen Anne Law consultation section" src="assets/images/ruth-headshot.jpg"/>
-</div>
-<div>
-<span class="eyebrow">Book an initial consultation</span>
-<h2>A one-hour meeting to discuss your property, burial wishes, and estate plan.</h2>
-<p class="microcopy" style="max-width: 62ch; font-size: 1.02rem; margin-bottom: 0.7rem;">If this article raises questions about creating a family burial ground, preserving property, or coordinating those goals with your estate plan, you can book directly below or send a brief note for a callback or email response first.</p>
-<div class="price-box" aria-label="Initial consultation billing" style="display:block; max-width:640px;">
-            <strong style="display:block; color:var(--accent); margin-bottom:0.25rem;">No upfront consultation payment</strong>
-            The initial meeting is billed only if you decide to retain Queen Anne Law, PLLC. If you choose not to move forward, you will not be charged for that meeting.
-          </div>
-<div style="margin-top:1rem; padding:0.9rem 1rem; border:1px solid var(--line); border-radius:14px; background:rgba(91,74,124,0.05);">
-<strong>Home Visit Available</strong><br/>
-            For clients in Queen Anne, Seattle, Ruth offers the option to conduct your initial consultation in your home.
-          </div>
-<p style="color: var(--muted); margin-top: 0;">
-            During this one-hour meeting, you can discuss your goals, family situation, existing documents, and the next steps toward a tailored estate plan or probate strategy.
+      <div class="container consult-grid" style="grid-template-columns: 1fr; max-width: 920px;">
+        <div>
+          <span class="eyebrow">Book an initial consultation</span>
+          <h2>Meet with Ruth to begin building a concrete estate plan or to discuss probate or trust administration.</h2>
+          <p class="section-intro" style="margin-bottom: 0.7rem; max-width: 100%;">
+            This consultation is the first step for clients seeking estate planning, probate, wills, trusts, and related services. Book a consultation or use the contact form if you would rather have Ruth follow up with you first. During this meeting, you can discuss your goals, family situation, existing documents, and the next steps toward a tailored estate plan or probate strategy.
           </p>
-<h3 class="subsection-title">Book online</h3>
-<div class="booking-card">
-<div class="calendly-inline-widget" data-url="https://calendly.com/ruthapahidean" style="min-width:320px;height:700px;"></div>
-<p style="color: var(--muted); margin-top: 0.75rem;">
-              Not ready to schedule yet? If you have general estate planning questions, you can explore them first using
-              <a href="https://www.pugetsoundcounsel.com/estate/queen-anne-estate-planning-attorney" rel="noopener" style="color: #1a73e8; text-decoration: underline;" target="_blank">our custom chatbot</a>.
-            </p>
-</div>
-<script async="" src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript"></script>
-<div class="form-card">
-<h3 class="subsection-title" style="margin-top: 0;">Prefer a callback or email first?</h3>
-<p class="form-note" style="margin-top: 0; font-size: 0.95rem;">
+
+          <div class="price-box" aria-label="Initial consultation billing" style="display:block; width:100%; max-width:100%;">
+            <strong style="display:block; color:var(--accent); margin-bottom:0.25rem;">No upfront consultation payment</strong>
+            The initial meeting is billed only if you decide to retain Queen Anne Law, PLLC. If you choose not to move forward, you will not be charged for that meeting. For estate planning, trust administration matters, or probate matters, Ruth can discuss hourly, flat-fee, or hybrid arrangements based on the work involved.
+          </div>
+
+          <div style="margin-top:1rem; width:100%; padding:0.9rem 1rem; border:1px solid var(--line); border-radius:14px; background:rgba(91,74,124,0.05);">
+            <strong>Home Visit Available</strong><br />
+            If you are located near the Queen Anne area, Ruth offers the option to conduct your initial consultation in your home.
+          </div>
+
+          <p style="color: var(--muted); margin-top: 0;">
+            
+          </p>
+          <h3 class="subsection-title">Book online</h3>
+          <div class="booking-card">
+            <p style="color: var(--muted); margin-top: 0;">Choose a convenient time using Microsoft Bookings.</p>
+            <a href="https://bookings.cloud.microsoft/bookwithme/user/c41d246a22774164b574dec998bca8eb@queenannelaw.com/meetingtype/-AeSYvt99UK_zOey_jnRFw2?anonymous&ismsaljsauthenabled&ep=mcard" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book time with Ruth</a>
+          </div>
+          <div class="form-card">
+            <h3 class="subsection-title" style="margin-top: 0;">Prefer a callback or email first?</h3>
+            <p class="form-note" style="margin-top: 0; font-size: 0.95rem;">
               Send a brief note and Ruth can follow up to discuss next steps.
             </p>
-<form action="https://formsubmit.co/ruthapahidean@gmail.com" id="consult-form" method="POST" name="consultation-request">
-<input name="_subject" type="hidden" value="New Queen Anne Law family burial ground consultation request"/>
-<input name="_captcha" type="hidden" value="false"/>
-<div>
-<label for="name">Full name</label>
-<input id="name" name="name" placeholder="Your name" required="" type="text"/>
-</div>
-<div>
-<label for="email">Email address</label>
-<input id="email" name="email" placeholder="you@example.com" required="" type="email"/>
-</div>
-<div class="full">
-<label for="phone">Phone number</label>
-<input id="phone" name="phone" placeholder="(206) 555-0123" type="tel"/>
-</div>
-<div class="full">
-<label for="details">Brief details</label>
-<textarea id="details" name="details" placeholder="Tell Ruth a little about your situation and the best way to reach you."></textarea>
-</div>
-<div class="full">
-<button class="btn btn-primary" id="consult-submit" type="submit">Send Consultation Request</button>
-</div>
-<p id="form-success" style="display:none; margin-top:1rem; padding:1rem; border-radius:10px; background:#eef7f0; border:1px solid #cfe8d6; color:#2f6b3f; font-weight:500;">
+            <form id="consult-form" name="consultation-request" method="POST" action="https://formsubmit.co/ruthapahidean@gmail.com">
+              <input type="hidden" name="_subject" value="New Queen Anne Law consultation request" />
+              <input type="hidden" name="_captcha" value="false" />
+              <div>
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" required />
+              </div>
+              <div>
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+              <div class="full">
+                <label for="phone">Phone number</label>
+                <input id="phone" name="phone" type="tel" placeholder="(206) 555-0123" />
+              </div>
+              <div class="full">
+                <label for="details">Brief details</label>
+                <textarea id="details" name="details" placeholder="Tell Ruth a little about your situation and the best way to reach you."></textarea>
+              </div>
+              <div class="full">
+                <button id="consult-submit" type="submit" class="btn btn-primary">Send Consultation Request</button>
+              </div>
+              <p id="form-success" style="display:none; margin-top:1rem; padding:1rem; border-radius:10px; background:#eef7f0; border:1px solid #cfe8d6; color:#2f6b3f; font-weight:500;">
                 ✓ Your request has been sent. Ruth will follow up shortly.
               </p>
-<p id="form-error" style="display:none; margin-top:1rem; padding:1rem; border-radius:10px; background:#fbefef; border:1px solid #e8cfcf; color:#8a2d2d; font-weight:500;">
+              <p id="form-error" style="display:none; margin-top:1rem; padding:1rem; border-radius:10px; background:#fbefef; border:1px solid #e8cfcf; color:#8a2d2d; font-weight:500;">
                 Something went wrong. Please try again.
               </p>
-</form>
-</div>
-</div>
-</div>
-</section>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
 </main>
 <footer>
-<div class="container footer-grid">
-<div>
-<strong>Queen Anne Law</strong><br/>
-        Estate Planning &amp; Probate in Queen Anne Seattle
-      </div>
-<div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong>Queen Anne Law, PLLC</strong><br />
+        Estate Planning & Probate in Queen Anne, Seattle<br />
         Wills • Trusts • Estates • Probate
       </div>
-<div>
-        © <span id="copyright-year"></span> Queen Anne Law
+      <div>
+        &copy; 2026-2027 Queen Anne Law, PLLC
       </div>
-      <div class="footer-resource">
+          <div class="footer-resource">
         <a href="https://washingtonprobates.com/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;font-weight:600;">Washington Probates</a><br />
         <span style="font-size:0.88rem;">A resource from Queen Anne Law, PLLC</span>
       </div>
 </div>
-</footer>
+  </footer>
 <script>
-    document.getElementById('copyright-year').textContent = new Date().getFullYear();
+    
 
     const consultForm = document.getElementById('consult-form');
     const submitButton = document.getElementById('consult-submit');
@@ -707,15 +715,6 @@ gtag('event', 'conversion', {
 }
 });
   </script>
-<!-- Google Ads conversion tracking for completed Calendly bookings -->
-<script>
-    window.addEventListener('message', function(e) {
-      if (e.data && e.data.event === 'calendly.event_scheduled') {
-        gtag('event', 'conversion', {
-          'send_to': 'AW-725841277/QlfiCKCEnt0cEP3qjdoC'
-        });
-      }
-    });
-  </script>
+
 </body>
 </html>

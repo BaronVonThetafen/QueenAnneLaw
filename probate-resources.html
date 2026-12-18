@@ -372,6 +372,16 @@
   
     .nav-links .nav-phone { color: var(--accent); font-weight: 700; white-space: nowrap; }
     .nav-links .nav-phone:hover { text-decoration: underline; }
+
+/* Homepage-matched navigation, consultation and footer */
+.nav-links .nav-phone { color:var(--accent);font-weight:700;white-space:nowrap; }
+.nav-links .nav-phone:hover { text-decoration:underline; }
+.section.consultation h2 {font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.15;margin:0 0 .8rem;font-weight:600;}
+.section.consultation .section-intro {max-width:100%;color:var(--muted);margin-bottom:1.6rem;}
+#consult-submit {font-family:Georgia,"Times New Roman",serif;}
+.footer-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;align-items:start;border-top:1px solid var(--line);padding-top:1.25rem;}
+.footer-brand,.footer-resource {line-height:1.8;}
+@media(max-width:720px){.footer-grid {grid-template-columns:1fr;gap:1.25rem;} .nav {align-items:flex-start;flex-direction:column;} form {grid-template-columns:1fr;}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LegalService","telephone":"+1-253-234-4676","name":"Queen Anne Law","url":"https://queenannelaw.com/","image":"assets/images/ruth-headshot.jpg","description":"Estate planning and probate legal services in Queen Anne Seattle, including wills, trusts, probate, powers of attorney, and related estate matters.","areaServed":{"@type":"City","name":"Seattle"},"address":{"@type":"PostalAddress","addressLocality":"Seattle","addressRegion":"WA","addressCountry":"US"},"serviceType":["Estate planning","Wills","Trusts","Probate","Powers of attorney","Advance directives"]}</script>
 <style>
@@ -396,7 +406,22 @@
 .nav-resource { font-weight:600; }
 .footer-resource a { color:var(--accent,#5b4a7c); text-decoration:underline; }
 @media (max-width:760px) { .probate-resource .resource-grid { grid-template-columns:1fr; } }
-</style></head><body><header><div class="container nav"><a class="brand" href="index.html"><img alt="Queen Anne Law mark" src="assets/favicons/favicon-32x32.png"/><span>Queen Anne Law</span></a><nav aria-label="Primary" class="nav-links"><a href="index.html">Home</a><a href="blog.html">Blog</a><a class="btn btn-primary" href="index.html#consultation">Schedule a Consultation</a></nav></div></header><main><section class="section probate-resource" style="padding:4rem 0;"><div class="container"><span class="eyebrow">A resource prepared by Queen Anne Law, PLLC</span><h1>Washington Probates</h1><p class="section-intro">Questions about an estate after a death? Queen Anne Law also publishes <strong>Washington Probates</strong>, an educational resource about Washington estate administration. These topics can help you identify questions to discuss with an attorney.</p><div class="resource-grid">
+</style></head><body><header>
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <img src="assets/favicons/favicon-32x32.png" alt="Queen Anne Law logo" />
+        <span>Queen Anne Law</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#why-queen-anne">Why Us</a>
+        <a href="index.html#services">Services</a>
+	<a href="blog.html">Blog</a>
+        <a href="index.html#consultation">Consultation</a>
+        <a href="tel:+12532344676" class="nav-phone" aria-label="Call Queen Anne Law at 253-234-4676">☎ 253-234-4676</a>
+<a href="https://bookings.cloud.microsoft/bookwithme/user/c41d246a22774164b574dec998bca8eb@queenannelaw.com/meetingtype/-AeSYvt99UK_zOey_jnRFw2?anonymous&ismsaljsauthenabled&ep=mcard" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book Initial Consultation</a>
+      </nav>
+    </div>
+  </header><main><section class="section probate-resource" style="padding:4rem 0;"><div class="container"><span class="eyebrow">A resource prepared by Queen Anne Law, PLLC</span><h1>Washington Probates</h1><p class="section-intro">Questions about an estate after a death? Queen Anne Law also publishes <strong>Washington Probates</strong>, an educational resource about Washington estate administration. These topics can help you identify questions to discuss with an attorney.</p><div class="resource-grid">
 <a class="resource-tile" data-probate-path="do-i-need-probate.html" href="probate-resources.html#do-i-need-probate" id="do-i-need-probate"><h3>Do I need probate?</h3><p>Understand when Washington probate may be necessary and which estate circumstances matter.</p></a>
 <a class="resource-tile" data-probate-path="out-of-state-executor.html" href="probate-resources.html#out-of-state-executor" id="out-of-state-executor"><h3>Living outside Washington?</h3><p>Find out how personal representatives may handle Washington estates from another state.</p></a>
 <a class="resource-tile" data-probate-path="inherited-house.html" href="probate-resources.html#inherited-house" id="inherited-house"><h3>Inheriting a house</h3><p>Learn about ownership, administration and transfer of inherited Washington real estate.</p></a>
@@ -406,4 +431,133 @@
 <a class="resource-tile" data-probate-path="washington-probate-process.html" href="probate-resources.html#washington-probate-process" id="washington-probate-process"><h3>Washington probate overview</h3><p>Starting probate, administering the estate and closing it.</p></a>
 <a class="resource-tile" data-probate-path="probate-cost.html" href="probate-resources.html#probate-cost" id="probate-cost"><h3>Probate costs and fee arrangements</h3><p>Understand different approaches to attorney fees, including flat, hourly and hybrid arrangements.</p></a>
 <a class="resource-tile" data-probate-path="probate-attorney.html" href="probate-resources.html#probate-attorney" id="probate-attorney"><h3>Hiring a Washington probate attorney</h3><p>What to look for in a probate attorney and how to discuss your matter.</p></a>
-</div><div class="resource-cta"><a class="btn btn-primary" href="index.html#consultation">Schedule a consultation with Ruth</a><a class="btn btn-secondary" href="index.html">Return to Queen Anne Law</a></div><p class="consult-smallprint">Seattle-based legal representation, with probate assistance for King County, Pierce County, and matters throughout Washington. Information on this page is general and is not legal advice.</p></div></section></main><footer><div class="container footer-grid"><div><strong>Queen Anne Law, PLLC</strong><br/>Seattle, Washington</div><div><a href="index.html#consultation">Schedule a consultation</a></div><div>253-234-4676</div></div></footer></body></html>
+</div><div class="resource-cta"><a class="btn btn-primary" href="index.html#consultation">Schedule a consultation with Ruth</a><a class="btn btn-secondary" href="index.html">Return to Queen Anne Law</a></div><p class="consult-smallprint">Seattle-based legal representation, with probate assistance for King County, Pierce County, and matters throughout Washington. Information on this page is general and is not legal advice.</p></div></section><section class="section consultation" id="consultation">
+      <div class="container consult-grid" style="grid-template-columns: 1fr; max-width: 920px;">
+        <div>
+          <span class="eyebrow">Book an initial consultation</span>
+          <h2>Meet with Ruth to begin building a concrete estate plan or to discuss probate or trust administration.</h2>
+          <p class="section-intro" style="margin-bottom: 0.7rem; max-width: 100%;">
+            This consultation is the first step for clients seeking estate planning, probate, wills, trusts, and related services. Book a consultation or use the contact form if you would rather have Ruth follow up with you first. During this meeting, you can discuss your goals, family situation, existing documents, and the next steps toward a tailored estate plan or probate strategy.
+          </p>
+
+          <div class="price-box" aria-label="Initial consultation billing" style="display:block; width:100%; max-width:100%;">
+            <strong style="display:block; color:var(--accent); margin-bottom:0.25rem;">No upfront consultation payment</strong>
+            The initial meeting is billed only if you decide to retain Queen Anne Law, PLLC. If you choose not to move forward, you will not be charged for that meeting. For estate planning, trust administration matters, or probate matters, Ruth can discuss hourly, flat-fee, or hybrid arrangements based on the work involved.
+          </div>
+
+          <div style="margin-top:1rem; width:100%; padding:0.9rem 1rem; border:1px solid var(--line); border-radius:14px; background:rgba(91,74,124,0.05);">
+            <strong>Home Visit Available</strong><br />
+            If you are located near the Queen Anne area, Ruth offers the option to conduct your initial consultation in your home.
+          </div>
+
+          <p style="color: var(--muted); margin-top: 0;">
+            
+          </p>
+          <h3 class="subsection-title">Book online</h3>
+          <div class="booking-card">
+            <p style="color: var(--muted); margin-top: 0;">Choose a convenient time using Microsoft Bookings.</p>
+            <a href="https://bookings.cloud.microsoft/bookwithme/user/c41d246a22774164b574dec998bca8eb@queenannelaw.com/meetingtype/-AeSYvt99UK_zOey_jnRFw2?anonymous&ismsaljsauthenabled&ep=mcard" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book time with Ruth</a>
+          </div>
+          <div class="form-card">
+            <h3 class="subsection-title" style="margin-top: 0;">Prefer a callback or email first?</h3>
+            <p class="form-note" style="margin-top: 0; font-size: 0.95rem;">
+              Send a brief note and Ruth can follow up to discuss next steps.
+            </p>
+            <form id="consult-form" name="consultation-request" method="POST" action="https://formsubmit.co/ruthapahidean@gmail.com">
+              <input type="hidden" name="_subject" value="New Queen Anne Law consultation request" />
+              <input type="hidden" name="_captcha" value="false" />
+              <div>
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" required />
+              </div>
+              <div>
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+              <div class="full">
+                <label for="phone">Phone number</label>
+                <input id="phone" name="phone" type="tel" placeholder="(206) 555-0123" />
+              </div>
+              <div class="full">
+                <label for="details">Brief details</label>
+                <textarea id="details" name="details" placeholder="Tell Ruth a little about your situation and the best way to reach you."></textarea>
+              </div>
+              <div class="full">
+                <button id="consult-submit" type="submit" class="btn btn-primary">Send Consultation Request</button>
+              </div>
+              <p id="form-success" style="display:none; margin-top:1rem; padding:1rem; border-radius:10px; background:#eef7f0; border:1px solid #cfe8d6; color:#2f6b3f; font-weight:500;">
+                ✓ Your request has been sent. Ruth will follow up shortly.
+              </p>
+              <p id="form-error" style="display:none; margin-top:1rem; padding:1rem; border-radius:10px; background:#fbefef; border:1px solid #e8cfcf; color:#8a2d2d; font-weight:500;">
+                Something went wrong. Please try again.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+</main><footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong>Queen Anne Law, PLLC</strong><br />
+        Estate Planning & Probate in Queen Anne, Seattle<br />
+        Wills • Trusts • Estates • Probate
+      </div>
+      <div>
+        &copy; 2026-2027 Queen Anne Law, PLLC
+      </div>
+          <div class="footer-resource">
+        <a href="https://washingtonprobates.com/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;font-weight:600;">Washington Probates</a><br />
+        <span style="font-size:0.88rem;">A resource from Queen Anne Law, PLLC</span>
+      </div>
+</div>
+  </footer><script>
+
+    const consultForm = document.getElementById('consult-form');
+    const submitButton = document.getElementById('consult-submit');
+    const successMessage = document.getElementById('form-success');
+    const errorMessage = document.getElementById('form-error');
+
+    consultForm.addEventListener('submit', async function(e) {
+      e.preventDefault();
+
+      successMessage.style.display = 'none';
+      errorMessage.style.display = 'none';
+
+      const originalText = submitButton.textContent;
+      submitButton.disabled = true;
+      submitButton.textContent = 'Sending...';
+
+      try {
+        const formData = new FormData(consultForm);
+        const response = await fetch('https://formsubmit.co/ajax/ruthapahidean@gmail.com', {
+          method: 'POST',
+          headers: {
+            'Accept': 'application/json'
+          },
+          body: formData
+        });
+
+      if (!response.ok) {
+  throw new Error('Submission failed');
+}
+
+consultForm.reset();
+successMessage.style.display = 'block';
+successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+// Google Ads conversion - successful form submission
+gtag('event', 'conversion', {
+  'send_to': 'AW-725841277/QlfiCKCEnt0cEP3qjdoC'
+});
+
+} catch (error) {
+  errorMessage.style.display = 'block';
+  errorMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+} finally {
+  submitButton.disabled = false;
+  submitButton.textContent = originalText;
+}
+});
+  </script>
+</body></html>
